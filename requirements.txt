@@ -1,0 +1,8 @@
+streamlit
+openai>=1.30
+python-dotenv
+requests
+beautifulsoup4
+python-docx
+python-pptx
+pypdf

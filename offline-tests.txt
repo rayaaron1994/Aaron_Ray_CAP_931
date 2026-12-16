@@ -1,0 +1,13 @@
+test_bad_id (test_dex.Tests.test_bad_id) ... ok
+test_duplicate (test_dex.Tests.test_duplicate) ... ok
+test_empty (test_dex.Tests.test_empty) ... ok
+test_handoff (test_dex.Tests.test_handoff) ... ok
+test_length (test_dex.Tests.test_length) ... ok
+test_missing_competitor (test_dex.Tests.test_missing_competitor) ... ok
+test_sheet (test_dex.Tests.test_sheet) ... ok
+test_unverified (test_dex.Tests.test_unverified) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.000s
+
+OK
